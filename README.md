@@ -50,4 +50,4 @@
 
 <img src="https://raw.githubusercontent.com/ibomen111/SES-Plus/main/SES%2B/bayrak/tr.png" height="16" alt="TR"> FİKİR VE TASARIM: IBOMEN111. KOD, YAPAY ZEKÂ YARDIMIYLA YAZILDI. DOSYALAR İMZALI OLMADIĞI İÇİN WINDOWS "BİLİNMEYEN YAYINCI" UYARISI GÖSTEREBİLİR.
 
-<img src="https://raw.githubusercontent.com/ibomen111/SES-Plus/main/SES%2B/bayrak/en.png" height="16" alt="EN"> IDEA AND DESIGN: IBOMEN111. THE CODE WAS WRITTEN WITH HELP FROM AI. THE FILES ARE NOT CODE-SIGNED, SO WINDOWS MAY WARN ABOUT AN UNKNOWN PUBLISHER.
+<img src="https://raw.githubusercontent.com/ibomen111/SES-Plus/main/SES%2B/bayrak/en.png" height="16" alt="EN"> IDEA AND DESIGN: IBOMEN111. THE CODE WAS WRITTEN WITH HELP FROM AI. THE FILES ARE NOT CODE-SIGNED, SO WINDOWS MAY WARN ABOUT AN UNKNOWN PUBLISHER.  
