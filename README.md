@@ -1,3 +1,11 @@
+<img width="999" height="150" alt="projeler" src="https://github.com/user-attachments/assets/708e450e-fc7a-4180-adad-3863ca14e31c" />
+<img width="1200" height="400" alt="pil" src="https://github.com/user-attachments/assets/9ba807dd-e41f-4f74-9007-0c8e098b06ac" />
+<img width="774" height="150" alt="indir" src="https://github.com/user-attachments/assets/2457450b-7ec5-4cb7-b896-369cf4368477" />
+<img width="1200" height="400" alt="hero" src="https://github.com/user-attachments/assets/a7fb3f89-3d0b-4c38-a820-a7e5f2a81eb4" />
+<img width="1200" height="400" alt="ceviri" src="https://github.com/user-attachments/assets/9dae10fc-b48c-4e1f-9593-53ac938a7004" />
+<img width="768" height="150" alt="uygulama" src="https://github.com/user-attachments/assets/bce27fa6-016b-4f5a-91ae-5b4a34ca86bb" />
+<img width="810" height="150" alt="tasinabilir" src="https://github.com/user-attachments/assets/9aaac025-fb8e-4175-b32f-feceb31ff7ed" />
+<img width="1200" height="400" alt="ses" src="https://github.com/user-attachments/assets/a79f2231-d737-4bd9-8a39-376efd83b423" />
 [README.md](https://github.com/user-attachments/files/37080348/README.md)
 <p align="center">
   <a href="https://github.com/ibomen111?tab=repositories"><img src="assets/hero.gif" width="100%" alt="SADE PROGRAMLAR: REKLAMSIZ, AÇIK KAYNAK, WINDOWS İÇİN. SIMPLE APPS: AD-FREE, OPEN SOURCE, FOR WINDOWS."></a>
